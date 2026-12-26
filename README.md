@@ -1,41 +1,41 @@
 # Hi, I'm Satyveer Singh 👋
 
-### Software Developer • Issue Resolver • Continuous Improver
+### Software Developer · Issue Resolver · Continuous Improver
 
-I enjoy finding the root cause of complex problems and turning them into reliable, maintainable solutions.
+I enjoy taking ambiguous problems, finding their root cause, and turning them into simple, dependable solutions.
 
-My approach is simple:
+> I don't just fix issues; I improve the conditions that created them.
 
-> Understand the problem deeply. Fix the right thing. Leave the system better than I found it.
+## What I build and improve
 
-## What I work with
+- **Backend systems and APIs** with C#, ASP.NET Core and REST
+- **Data-heavy applications** with SQL Server, NHibernate and Redis
+- **Cloud and infrastructure** with Azure Functions and Terraform
+- **Reliability and diagnostics** through testing, structured logging and OpenTelemetry
+- **Practical local-first AI tools** for education, accessibility and productivity
 
-- **Backend:** C#, ASP.NET Core, MVC, REST APIs
-- **Data:** SQL Server, NHibernate, Redis
-- **Cloud & Infrastructure:** Azure Functions, Terraform
-- **Observability:** OpenTelemetry, logging, diagnostics
-- **Engineering:** Debugging, root-cause analysis, automation, clean code and system improvement
+## Selected projects
 
-## What I enjoy
+- **Ganit Sathi** — A local-first CBSE Class IX mathematics tutor with interactive lessons, practice, revision scheduling and optional AI assistance.
+- **Raya** — A hands-free Windows desktop assistant using local language models, offline speech recognition and local computer vision.
+- **ClinicFlow** — An assistant-first clinic workflow SaaS application built as a full-stack monorepo.
 
-- Resolving difficult production and development issues
-- Improving existing systems instead of only building new ones
-- Automating repetitive work
-- Making applications more reliable and maintainable
-- Learning and building practical tools
+## Engineering mindset
 
-## Current focus
+- Root-cause analysis over quick patches
+- Small, testable and maintainable changes
+- Privacy and security considered from the beginning
+- Clear documentation that helps the next person
+- Continuous improvement of both code and process
 
-- Building useful software projects
-- Exploring local AI and education-focused applications
-- Improving my cloud, backend and system-design skills
+## Currently exploring
 
-## Featured work
+- Local AI and privacy-preserving applications
+- Education technology and adaptive learning
+- Backend architecture, observability and automation
+- Better ways to make software easier to understand and operate
 
-I use this profile to showcase practical projects, technical experiments and solutions that demonstrate how I think and build.
+## Open to meaningful engineering conversations
 
-## Connect with me
+I’m interested in software development, backend engineering, debugging, reliability, automation and products that benefit from thoughtful problem-solving.
 
-- LinkedIn: [Add your LinkedIn URL]
-- Portfolio: [Add your portfolio URL]
-- Email: [Add your professional email]
